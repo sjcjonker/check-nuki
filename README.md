@@ -119,3 +119,7 @@ GNU General Public License version 3 (GPL-3.0-only). See [LICENSE](LICENSE).
 ## Development and releases
 
 Development happens in the private `check-nuki-dev` repository. The public [check-nuki](https://github.com/sjcjonker/check-nuki) repository contains curated release snapshots without development history.
+
+## Upstream references
+
+- [Nuki Bridge HTTP API documentation](https://developer.nuki.io/t/bridge-http-api/26)
