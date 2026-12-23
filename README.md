@@ -27,7 +27,7 @@ Install the plugin in your Nagios plugin directory (adjust the path for your sys
 sudo install -m 0755 check_nuki.py /usr/local/lib/nagios/plugins/check_nuki.py
 ```
 
-Run `python3 check_nuki.py --help` for all supported options.
+Run `./check_nuki.py --help` for all supported options.
 
 ## Authentication and permissions
 
@@ -46,8 +46,8 @@ Both file types must be **root-owned and mode 0640 or stricter**, readable by th
 Example (choose one):
 
 ```sh
-python3 check_nuki.py --host 192.0.2.10 --nuki-id 12345678 --mode battery --resource-macro USER15
-python3 check_nuki.py --host 192.0.2.10 --nuki-id 12345678 --mode battery --token-file /etc/nagios4/private/nuki/token
+./check_nuki.py --host 192.0.2.10 --nuki-id 12345678 --mode battery --resource-macro USER15
+./check_nuki.py --host 192.0.2.10 --nuki-id 12345678 --mode battery --token-file /etc/nagios4/private/nuki/token
 ```
 
 Requests authenticate with an encrypted token using PyNaCl. Ensure that the Bridge and monitoring host have accurate clocks; authentication has a limited time window.
@@ -59,10 +59,10 @@ Requests authenticate with an encrypted token using PyNaCl. Ensure that the Brid
 For illustration, replace the documentation IP and Nuki ID with actual values:
 
 ```sh
-python3 check_nuki.py --host 192.0.2.10 --port 8080 --nuki-id 12345678 --mode battery --resource-macro USER10
-python3 check_nuki.py --host 192.0.2.10 --port 8080 --nuki-id 12345678 --mode health --resource-macro USER10
-python3 check_nuki.py --host 192.0.2.10 --port 8080 --nuki-id 12345678 --mode cloud --resource-macro USER10
-python3 check_nuki.py --host 192.0.2.10 --port 8080 --nuki-id 12345678 --mode bluetooth --resource-macro USER10
+./check_nuki.py --host 192.0.2.10 --port 8080 --nuki-id 12345678 --mode battery --resource-macro USER10
+./check_nuki.py --host 192.0.2.10 --port 8080 --nuki-id 12345678 --mode health --resource-macro USER10
+./check_nuki.py --host 192.0.2.10 --port 8080 --nuki-id 12345678 --mode cloud --resource-macro USER10
+./check_nuki.py --host 192.0.2.10 --port 8080 --nuki-id 12345678 --mode bluetooth --resource-macro USER10
 ```
 
 | Mode | Checks |
